@@ -1,0 +1,40 @@
+{
+  "_note": "Single-take stabilized front-panel background replacement (no virtual shots -> mode defaults to tracked camera). Measures ref_corners on front outer quad (incl. rack ears); bottom of ref quad IS Y=0 (desk level).",
+  "work_dir": "/home/user/video_bg_swap_reuse",
+  "video_path": "/home/user/DJI_0722_D.MP4",
+  "product_name": "NOXCOM OPTICAL SWITCH",
+  "product_model": "NXOSR10132B-FA",
+  "fps": 59.94005994005994,
+  "W_m": 0.4826,
+  "H_m": 0.0889,
+  "f_px": 1066.67,
+  "Y_desk": 0.0,
+  "skirt_top_y": 0.012,
+  "foot_darken": false,
+  "start_fi": 270,
+  "end_fi": 495,
+  "sam2": {
+    "ann_fi": 449,
+    "box": [235, 430, 1795, 925],
+    "pos_points": [[1100, 740], [960, 630], [540, 665], [280, 760], [1750, 675]],
+    "neg_points": [],
+    "ckpt": "/home/user/models/sam2.1_hiera_large.pt",
+    "cfg": "configs/sam2.1/sam2.1_hiera_l.yaml"
+  },
+  "track": {
+    "ref_fi": 449,
+    "ref_corners_px": [[246.7, 624.3], [1775.9, 630.4], [1754.0, 896.4], [260.5, 891.0]],
+    "smooth_sigma": 2.5,
+    "max_step_m": 0.02
+  },
+  "backdrop": {
+    "image": "bg_A_optics_lab.jpg",
+    "z_bg": -0.42,
+    "width": 3.2,
+    "top_frac": 0.6875,
+    "samples": 20
+  },
+  "fx": {
+    "enabled": false
+  }
+}

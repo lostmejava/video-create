@@ -1,0 +1,90 @@
+{
+  "work_dir": "/home/user/vbs_0728_reuse",
+  "video_path": "/home/user/DJI_0728_D.MP4",
+  "product_name": "NOXCOM OPTICAL SWITCH",
+  "product_model": "NXOSR10132B-FA",
+  "fps": 59.94005994005994,
+  "W_m": 0.446,
+  "H_m": 0.0889,
+  "f_px": 1066.67,
+  "Y_desk": -0.008,
+  "skirt_top_y": 0.018,
+  "foot_darken": true,
+  "start_fi": 0,
+  "end_fi": 432,
+  "sam2": {
+    "ann_fi": 299,
+    "box": [200, 430, 1630, 735],
+    "pos_points": [[600, 560], [1100, 560], [900, 500], [450, 610], [1350, 560], [300, 690], [1500, 680]],
+    "neg_points": [],
+    "ckpt": "/home/user/models/sam2.1_hiera_large.pt",
+    "cfg": "configs/sam2.1/sam2.1_hiera_l.yaml"
+  },
+  "track": {
+    "ref_fi": 299,
+    "ref_corners_px": [[207.74, 440.53], [1619.63, 442.84], [1614.99, 725.58], [208.69, 721.70]],
+    "smooth_sigma": 2.5,
+    "max_step_m": 0.02
+  },
+  "backdrop": {
+    "image": "bg_A_optics_lab.jpg",
+    "z_bg": -0.42,
+    "width": 3.2,
+    "top_frac": 0.6875,
+    "samples": 20
+  },
+  "shots": [
+    {
+      "label": "OVERVIEW",
+      "length": 144,
+      "src_start": 0,
+      "mode": "linear",
+      "C_from": [0.016, 0.126, 0.342],
+      "C_to": [-0.010, 0.113, 0.326],
+      "target_from": [0.0, 0.053, 0.0],
+      "target_to": [0.0, 0.053, 0.0],
+      "f_scale_from": 1.05,
+      "f_scale_to": 1.14
+    },
+    {
+      "label": "INTERFACE ARC",
+      "length": 144,
+      "src_start": 289,
+      "mode": "arc",
+      "radius": 0.336,
+      "height": 0.066,
+      "yaw_deg_from": -6.5,
+      "yaw_deg_to": 5.0,
+      "center_offset_x": 0.004,
+      "target_from": [0.0, 0.044, 0.0],
+      "target_to": [0.0, 0.044, 0.0],
+      "f_scale_from": 1.13,
+      "f_scale_to": 1.13
+    },
+    {
+      "label": "POWER & COOLING",
+      "length": 144,
+      "src_start": 145,
+      "mode": "linear",
+      "C_from": [0.015, 0.082, 0.334],
+      "C_to": [0.015, 0.072, 0.322],
+      "target_from": [0.035, 0.042, 0.0],
+      "target_to": [0.070, 0.042, 0.0],
+      "f_scale_from": 1.38,
+      "f_scale_to": 1.56
+    }
+  ],
+  "fx": {
+    "enabled": true,
+    "title": "NOXCOM OPTICAL SWITCH",
+    "subtitle_prefix": "NXOSR10132B-FA",
+    "chip": "SYSTEM  STANDBY",
+    "ring_center_z": -0.11,
+    "ring_radii": [0.245, 0.272, 0.315],
+    "callouts": [
+      {"center": [-0.121, 0.021], "half": [0.050, 0.022], "offset": [-95, -125], "title": "LAN / USB / TRIGGER", "subtitle": "COMMS INTERFACE", "delay": 0.20},
+      {"center": [0.0602, 0.0445], "half": [0.033, 0.033], "offset": [-125, -165], "title": "COOLING FAN", "subtitle": "THERMAL VENT", "delay": 0.35},
+      {"center": [0.155, 0.031], "half": [0.037, 0.031], "offset": [55, -125], "title": "POWER MODULE", "subtitle": "AC IN · SWITCH", "delay": 0.50}
+    ]
+  }
+}

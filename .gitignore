@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+*.env.local
+config.local.json
+resolved_config.json
+out/
+tmp/
+logs/
+*.log
+*.mp4
+*.miora
+.DS_Store
+Thumbs.db
